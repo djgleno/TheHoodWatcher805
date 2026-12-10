@@ -38,6 +38,36 @@ h1,h2,h3{line-height:1.24}h1,h2{font-family:Georgia,serif}h1{font-size:clamp(2re
 <nav aria-label="Primary navigation"><a href="#top">Top Story</a><a href="#latest">Today's Briefing</a><a href="#accountability">Accountability</a><a href="#community">Community</a><a href="#travel">Travel &amp; Leisure</a><a href="#archive">Archive</a><a href="#standards">Editorial Standards</a><a href="good-cops-bad-cops.html">Good Cops and Bad Cops</a></nav>
 </header>
 <main>
+<section id="hw-local-ads" aria-label="Local advertising" style="margin:0 0 1.5rem;font-family:system-ui,sans-serif">
+<style>
+#hw-local-ads .hw-ad{border:1px solid #536074;border-radius:12px;overflow:hidden;padding:clamp(18px,3vw,32px);position:relative;isolation:isolate;color:#fff}
+#hw-local-ads .hw-ad[hidden]{display:none}
+#hw-local-ads .hw-auto{background:linear-gradient(115deg,#20252c,#43494f);border-left:6px solid #e5a641}
+#hw-local-ads .hw-bail{background:radial-gradient(ellipse at 95% 0%,#23466a 0%,transparent 64%),linear-gradient(120deg,#07162a,#142c49);border-left:6px solid #f5cb72}
+#hw-local-ads .hw-kicker{font-size:.73rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#f3cf85;margin:0 0 .4rem}
+#hw-local-ads .hw-ad-title{font-size:clamp(1.5rem,3.4vw,2.5rem);font-weight:900;letter-spacing:-.035em;line-height:1.12;margin:.2rem 0 .55rem;font-family:system-ui,sans-serif;color:white}
+#hw-local-ads .hw-layout{display:flex;gap:1rem 2.5rem;align-items:center;justify-content:space-between;flex-wrap:wrap}
+#hw-local-ads .hw-ad p{margin:.35rem 0;color:#e9eef7}
+#hw-local-ads .hw-call{display:inline-block;background:#f5cb72;color:#101d2d;text-decoration:none;border-radius:8px;padding:.5rem 1rem;font-size:clamp(1.3rem,3.4vw,2.25rem);font-weight:900;line-height:1.3;white-space:nowrap}
+#hw-local-ads .hw-call:hover{background:white;color:#0c1b2b}
+#hw-local-ads .hw-links a{color:white}
+#hw-local-ads .hw-links{font-size:.87rem}
+#hw-local-ads .hw-controls{display:flex;align-items:center;gap:.6rem;justify-content:space-between;margin:.5rem 0;color:var(--muted);font-size:.75rem}
+#hw-local-ads button{border:1px solid #596475;background:#202a36;color:white;border-radius:5px;padding:.35rem .65rem;cursor:pointer;font:inherit}
+#hw-local-ads button:focus-visible,#hw-local-ads a:focus-visible{outline:3px solid white;outline-offset:3px}
+#hw-local-ads .hw-ad-status{font-variant-numeric:tabular-nums}
+</style>
+<div class="hw-ad hw-auto" data-hw-slide>
+<div class="hw-layout"><div><p class="hw-kicker">Local advertising &bull; Paso Robles</p><h2 class="hw-ad-title">Paso Robles Auto Wrecking</h2><p>Auto parts &bull; Auto dismantling</p></div><a class="hw-call" href="tel:+18052383738" aria-label="Call Paso Robles Auto Wrecking at 805 238 3738">805-238-3738</a></div>
+</div>
+<div class="hw-ad hw-bail" data-hw-slide>
+<div class="hw-layout"><div><p class="hw-kicker">Local advertising &bull; 24/7 bail bond hotline</p><h2 class="hw-ad-title">BAIL CENTRAL <span style="color:#f5cb72">BAIL BONDS</span></h2><p style="font-size:1.12rem;font-weight:750">When someone you love needs help.</p><p>Confidential assistance &bull; Payment options available</p><p>Serving Arroyo Grande and all of San Luis Obispo County.</p></div><div><p class="hw-kicker">Call anytime &bull; Day or night</p><a class="hw-call" href="tel:+18054747777" aria-label="Call Bail Central at 805 474 7777">805-474-7777</a><p class="hw-links"><a href="tel:+18055035114" lang="es">Espa&ntilde;ol: 805-503-5114</a><br><a href="https://www.bailcentral.com/san-luis-obispo-bail-bonds/" rel="noopener noreferrer">BailCentral.com</a></p></div></div>
+</div>
+<div class="hw-controls"><span>Local business advertising</span><div><span class="hw-ad-status" aria-live="off">1 / 2</span> <button type="button" data-hw-pause>Pause</button> <button type="button" data-hw-next>Next ad</button></div></div>
+<script>
+(()=>{const root=document.getElementById('hw-local-ads'),slides=Array.from(root.querySelectorAll('[data-hw-slide]')),pause=root.querySelector('[data-hw-pause]'),next=root.querySelector('[data-hw-next]'),status=root.querySelector('.hw-ad-status');let index=0,timer=null,paused=window.matchMedia('(prefers-reduced-motion: reduce)').matches,interacting=false;function show(i){index=i%slides.length;slides.forEach((el,n)=>el.hidden=n!==index);status.textContent=(index+1)+' / '+slides.length}function stop(){if(timer!==null)window.clearInterval(timer);timer=null}function sync(){stop();pause.textContent=paused?'Play':'Pause';if(!paused&&!interacting&&!document.hidden)timer=window.setInterval(()=>show(index+1),12000)}pause.addEventListener('click',()=>{paused=!paused;sync()});next.addEventListener('click',()=>{show(index+1);sync()});root.addEventListener('pointerenter',()=>{interacting=true;sync()});root.addEventListener('pointerleave',()=>{interacting=root.contains(document.activeElement);sync()});root.addEventListener('focusin',()=>{interacting=true;sync()});root.addEventListener('focusout',e=>{interacting=root.contains(e.relatedTarget)||root.matches(':hover');sync()});document.addEventListener('visibilitychange',sync);show(0);sync()})();
+</script>
+</section>
 <section id="top">
 <div class="dateline"><time datetime="2026-12-09">WEDNESDAY, DECEMBER 9, 2026</time> &bull; CENTRAL COAST EVENING EDITION &bull; PACIFIC TIME</div>
 <h1>Tonight on the Central Coast</h1>
